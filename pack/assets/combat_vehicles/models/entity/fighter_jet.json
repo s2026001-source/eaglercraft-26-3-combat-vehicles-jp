@@ -1,91 +1,147 @@
 {
-  "credit": "Eaglercraft 26.3 日本語版 戦闘機モデル",
+  "credit": "Eaglercraft 26.3 ステルス戦闘機モデル",
   "texture_size":,
   "textures": { "0": "combat_vehicles:entity/fighter_jet" },
   "elements": [
     {
-      "name": "fuselage",
-      "from": [4, 4, -14], "to":,
+      "name": "fuselage_center",
+      "from": [3, 5, -14], "to":,
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "nose",
-      "from": [6, 5, -26], "to": [10, 8, -14],
+      "name": "nose_mid",
+      "from": [5, 5.5, -24], "to": [11, 8.5, -14],
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "canopy",
-      "from": [5.5, 10, -10], "to": [10.5, 13, 2],
+      "name": "radome_tip",
+      "from": [6.5, 6, -32], "to": [9.5, 7.8, -24],
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "left_wing",
-      "from": [-16, 6, -2], "to": [4, 7.5, 16],
+      "name": "canopy_glass",
+      "from": [5.5, 9, -14], "to": [10.5, 12.5, -1],
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "right_wing",
-      "from": [12, 6, -2], "to": [32, 7.5, 16],
+      "name": "intake_left",
+      "from": [0.5, 4.5, -10], "to":,
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "tail",
-      "from": [7.5, 10, 16], "to": [8.5, 20, 25],
+      "name": "intake_right",
+      "from": [13, 4.5, -10], "to": [15.5, 8, 8],
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "nozzle",
-      "from": [5.5, 5, 26], "to": [10.5, 9, 30],
+      "name": "wing_left",
+      "from": [-16, 6.5, -2], "to": [1, 7.8, 14],
+      "rotation": {"angle": 22.5, "axis": "y", "origin": [1, 7, 6]},
       "faces": {
-        "north": {"uv":, "texture": "#0"},
-        "east":  {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"},
-        "west":  {"uv":, "texture": "#0"},
-        "up":    {"uv":, "texture": "#0"},
-        "down":  {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "wing_right",
+      "from": [15, 6.5, -2], "to": [32, 7.8, 14],
+      "rotation": {"angle": -22.5, "axis": "y", "origin": [15, 7, 6]},
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "missile_left",
+      "from": [-15, 5.5, 1], "to": [-14, 6.5, 13],
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "missile_right",
+      "from": [30, 5.5, 1], "to": [31, 6.5, 13],
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "v_tail_left",
+      "from": [3.5, 9, 14], "to": [4.5, 19, 23],
+      "rotation": {"angle": 22.5, "axis": "z", "origin": [4, 9, 18]},
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "v_tail_right",
+      "from": [11.5, 9, 14], "to": [12.5, 19, 23],
+      "rotation": {"angle": -22.5, "axis": "z", "origin": [12, 9, 18]},
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "nozzle_left",
+      "from": [4, 5.5, 22], "to": [7.5, 8.5, 27],
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "nozzle_right",
+      "from": [8.5, 5.5, 22], "to": [12, 8.5, 27],
+      "faces": {
+        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
       }
     }
-  ]
+  ],
+  "display": {
+    "head": {
+      "translation": [0, -16, 0],
+      "scale": [4.0, 4.0, 4.0]
+    },
+    "gui": {
+      "rotation":,
+      "scale": [0.3, 0.3, 0.3]
+    }
+  }
 }
