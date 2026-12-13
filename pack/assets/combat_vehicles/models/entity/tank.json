@@ -1,106 +1,73 @@
 {
-  "credit": "Eaglercraft 26.3 重装甲主力戦車モデル",
+  "credit": "Combat Vehicles",
   "texture_size":,
-  "textures": { "0": "combat_vehicles:entity/tank" },
+  "textures": {
+    "0": "combat_vehicles:entity/tank"
+  },
   "elements": [
     {
-      "name": "hull_main",
-      "from": [-6, 3, -10], "to":,
+      "name": "hull",
+      "from": [-6, 3, -10],
+      "to":,
       "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
-      }
-    },
-    {
-      "name": "glacis_slope",
-      "from": [-6, 4.5, -16], "to":,
-      "rotation": {"angle": 22.5, "axis": "x", "origin": [8, 6, -10]},
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
       }
     },
     {
       "name": "track_left",
-      "from": [-10, 0, -15], "to": [-6, 6, 31],
+      "from": [-10, 0, -14],
+      "to": [-6, 6, 30],
       "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
       }
     },
     {
       "name": "track_right",
-      "from": [22, 0, -15], "to":,
+      "from": [22, 0, -14],
+      "to":,
       "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "side_skirt_left",
-      "from": [-10.5, 4, -14], "to": [-9.5, 8.5, 30],
+      "name": "turret",
+      "from": [-1, 10, -4],
+      "to":,
       "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
       }
     },
     {
-      "name": "side_skirt_right",
-      "from": [25.5, 4, -14], "to": [26.5, 8.5, 30],
+      "name": "cannon",
+      "from": [6.5, 12, -28],
+      "to": [9.5, 15, -4],
       "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
-      }
-    },
-    {
-      "name": "turret_main",
-      "from": [-2, 10, -4], "to":,
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
-      }
-    },
-    {
-      "name": "turret_cheek",
-      "from": [-1, 10.5, -8], "to":,
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
-      }
-    },
-    {
-      "name": "main_cannon",
-      "from": [6.5, 12.5, -28], "to": [9.5, 15.5, -8],
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "south": {"uv": [8, 4.5, 12, 6], "texture": "#0"}, "west": {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "up": {"uv": [8, 4.5, 16, 6], "texture": "#0"}, "down": {"uv": [8, 4.5, 16, 6], "texture": "#0"}
-      }
-    },
-    {
-      "name": "muzzle_brake",
-      "from": [6, 12, -31], "to": [10, 16, -28],
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
-      }
-    },
-    {
-      "name": "commander_cupola",
-      "from":, "to":,
-      "faces": {
-        "north": {"uv":, "texture": "#0"}, "east": {"uv":, "texture": "#0"},
-        "south": {"uv":, "texture": "#0"}, "west": {"uv":, "texture": "#0"},
-        "up": {"uv":, "texture": "#0"}, "down": {"uv":, "texture": "#0"}
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv": [8, 4.5, 16, 6], "texture": "#0"},
+        "south": {"uv": [8, 4.5, 16, 6], "texture": "#0"},
+        "west":  {"uv": [8, 4.5, 16, 6], "texture": "#0"},
+        "up":    {"uv": [8, 4.5, 16, 6], "texture": "#0"},
+        "down":  {"uv": [8, 4.5, 16, 6], "texture": "#0"}
       }
     }
   ],
@@ -108,10 +75,6 @@
     "head": {
       "translation": [0, -18, 0],
       "scale": [3.8, 3.8, 3.8]
-    },
-    "gui": {
-      "rotation":,
-      "scale": [0.35, 0.35, 0.35]
     }
   }
 }
