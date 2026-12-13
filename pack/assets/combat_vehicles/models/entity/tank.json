@@ -2,12 +2,12 @@
   "credit": "Combat Vehicles",
   "texture_size":,
   "textures": {
-    "0": "combat_vehicles:entity/tank"
+    "0": "combat_vehicles:entity/fighter_jet"
   },
   "elements": [
     {
-      "name": "hull",
-      "from": [-6, 3, -10],
+      "name": "fuselage",
+      "from": [3, 5, -14],
       "to":,
       "faces": {
         "north": {"uv":, "texture": "#0"},
@@ -19,9 +19,9 @@
       }
     },
     {
-      "name": "track_left",
-      "from": [-10, 0, -14],
-      "to": [-6, 6, 30],
+      "name": "nose",
+      "from": [5.5, 5.5, -28],
+      "to": [10.5, 8.2, -14],
       "faces": {
         "north": {"uv":, "texture": "#0"},
         "east":  {"uv":, "texture": "#0"},
@@ -32,9 +32,9 @@
       }
     },
     {
-      "name": "track_right",
-      "from": [22, 0, -14],
-      "to":,
+      "name": "canopy",
+      "from": [5.5, 9, -12],
+      "to": [10.5, 12.5, 0],
       "faces": {
         "north": {"uv":, "texture": "#0"},
         "east":  {"uv":, "texture": "#0"},
@@ -45,9 +45,10 @@
       }
     },
     {
-      "name": "turret",
-      "from": [-1, 10, -4],
-      "to":,
+      "name": "wing_left",
+      "from": [-16, 6.5, -2],
+      "to": [3, 7.8, 14],
+      "rotation": {"angle": 22.5, "axis": "y", "origin": [3, 7, 6]},
       "faces": {
         "north": {"uv":, "texture": "#0"},
         "east":  {"uv":, "texture": "#0"},
@@ -58,23 +59,65 @@
       }
     },
     {
-      "name": "cannon",
-      "from": [6.5, 12, -28],
-      "to": [9.5, 15, -4],
+      "name": "wing_right",
+      "from": [13, 6.5, -2],
+      "to": [32, 7.8, 14],
+      "rotation": {"angle": -22.5, "axis": "y", "origin": [13, 7, 6]},
       "faces": {
         "north": {"uv":, "texture": "#0"},
-        "east":  {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "south": {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "west":  {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "up":    {"uv": [8, 4.5, 16, 6], "texture": "#0"},
-        "down":  {"uv": [8, 4.5, 16, 6], "texture": "#0"}
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "tail_left",
+      "from": [3.5, 9, 13],
+      "to": [4.5, 19, 22],
+      "rotation": {"angle": 22.5, "axis": "z", "origin": [4, 9, 17]},
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "tail_right",
+      "from": [11.5, 9, 13],
+      "to": [12.5, 19, 22],
+      "rotation": {"angle": -22.5, "axis": "z", "origin": [12, 9, 17]},
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "nozzle",
+      "from": [4.5, 5.5, 22],
+      "to": [11.5, 8.5, 27],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
       }
     }
   ],
   "display": {
     "head": {
-      "translation": [0, -18, 0],
-      "scale": [3.8, 3.8, 3.8]
+      "translation": [0, -16, 0],
+      "scale": [4.0, 4.0, 4.0]
     }
   }
 }
