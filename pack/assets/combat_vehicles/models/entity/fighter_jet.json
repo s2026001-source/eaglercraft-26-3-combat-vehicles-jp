@@ -1,0 +1,91 @@
+{
+  "credit": "Eaglercraft 26.3 日本語版 戦闘機モデル",
+  "texture_size":,
+  "textures": { "0": "combat_vehicles:entity/fighter_jet" },
+  "elements": [
+    {
+      "name": "fuselage",
+      "from": [4, 4, -14], "to":,
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "nose",
+      "from": [6, 5, -26], "to": [10, 8, -14],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "canopy",
+      "from": [5.5, 10, -10], "to": [10.5, 13, 2],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "left_wing",
+      "from": [-16, 6, -2], "to": [4, 7.5, 16],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "right_wing",
+      "from": [12, 6, -2], "to": [32, 7.5, 16],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "tail",
+      "from": [7.5, 10, 16], "to": [8.5, 20, 25],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "nozzle",
+      "from": [5.5, 5, 26], "to": [10.5, 9, 30],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east":  {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west":  {"uv":, "texture": "#0"},
+        "up":    {"uv":, "texture": "#0"},
+        "down":  {"uv":, "texture": "#0"}
+      }
+    }
+  ]
+}
