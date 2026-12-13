@@ -1,0 +1,6 @@
+{
+  "item.combat_vehicles.tank_spawn": "戦車 召喚アイテム",
+  "item.combat_vehicles.jet_spawn": "戦闘機 召喚アイテム",
+  "entity.combat_vehicles.tank": "主力戦車",
+  "entity.combat_vehicles.fighter_jet": "ステルス戦闘機"
+}
